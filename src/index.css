@@ -1,0 +1,143 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-cinzel: "Cinzel", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-script: "Great Vibes", cursive;
+}
+
+/* Luxury salon custom styling */
+.font-serif-luxury {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.font-cinzel {
+  font-family: "Cinzel", Georgia, serif;
+}
+
+.font-script {
+  font-family: "Great Vibes", cursive;
+}
+
+.text-gold-gradient {
+  background: linear-gradient(135deg, #fff2cc 0%, #e2be6c 40%, #b8860b 80%, #996515 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gold-bright {
+  color: #e5c378;
+}
+
+.bg-gold-gradient {
+  background: linear-gradient(135deg, #ecd189 0%, #caa049 50%, #a67c26 100%);
+}
+
+.bg-gold-gradient-hover:hover {
+  background: linear-gradient(135deg, #f3db9f 0%, #d4ac57 50%, #b58930 100%);
+}
+
+.border-gold-subtle {
+  border-color: rgba(212, 175, 55, 0.25);
+}
+
+.border-gold-medium {
+  border-color: rgba(212, 175, 55, 0.45);
+}
+
+/* Custom dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0f0e0d;
+}
+::-webkit-scrollbar-thumb {
+  background: #2b2518;
+  border-radius: 4px;
+  border: 1px solid rgba(212, 175, 55, 0.2);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #473a21;
+}
+
+/* Smooth GPU-accelerated continuous services marquee */
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: marquee-scroll 42s linear infinite;
+}
+
+.marquee-paused .animate-marquee-track,
+.marquee-viewport:hover .animate-marquee-track,
+.marquee-viewport:focus-within .animate-marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee-track {
+    animation-duration: 90s;
+  }
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Smooth anchor scrolling offset for fixed announcement bar + header */
+html {
+  scroll-padding-top: 108px;
+}
+
+/* Modern Announcement Bar Ticker & Shimmer */
+.animate-announcement-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: marquee-scroll 34s linear infinite;
+}
+
+.announcement-viewport:hover .animate-announcement-track,
+.announcement-viewport:focus-within .animate-announcement-track {
+  animation-play-state: paused;
+}
+
+@keyframes bar-shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.animate-bar-shimmer {
+  animation: bar-shimmer 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-announcement-track {
+    animation-duration: 75s;
+  }
+  .animate-bar-shimmer {
+    animation: none;
+    opacity: 0;
+  }
+}
+

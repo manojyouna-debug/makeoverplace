@@ -1,0 +1,8 @@
+{
+  "name": "Makeover Place Salon | Unisex Salon in Shivalik City, Mohali",
+  "description": "Experience professional hair, beauty, grooming and spa services at Makeover Place, a unisex salon in Shivalik City, Mohali. Call +91 73409 39827 to enquire or book your appointment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
